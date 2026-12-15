@@ -1,0 +1,19 @@
+body {
+    background-color: #ff7b00;   
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    color: black;              
+    text-align: center; /*Alinha tudo no meio*/          
+    
+}
+
+button {
+    background-color: #00ff80;  
+    color: black;                
+    font-size: 20px;
+    font-weight: bolder;/*Torna a letra mais legível*/
+    padding: 10px 20px; /*Aumenta o espaço interior do botão(altura;largura)*/
+}
+img {
+    height: 500px;
+}
